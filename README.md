@@ -39,8 +39,3 @@ python src/main.py
 - Cluster visualization
 - Gene expression analysis
 
-## ⭐ CV Value
-This project demonstrates expertise in:
-- Bioinformatics pipelines
-- Data analysis
-- Machine learning techniques
